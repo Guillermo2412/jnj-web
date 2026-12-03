@@ -1,0 +1,59 @@
+{
+  "name": "jnj-fotos",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "concurrently -k \"npm:api\" \"npm:web\"",
+    "api": "tsx server/main.ts",
+    "web": "vite",
+    "build": "prisma generate && tsc --noEmit && vite build",
+    "start": "tsx server/main.ts",
+    "worker": "tsx server/worker.ts",
+    "db:deploy": "prisma migrate deploy",
+    "postinstall": "prisma generate",
+    "organizer": "tsx scripts/organizer.ts",
+    "qr": "tsx scripts/qr.ts",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "load": "tsx scripts/load.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.850.0",
+    "@aws-sdk/lib-storage": "3.850.0",
+    "@nestjs/common": "^11.1.0",
+    "@nestjs/core": "^11.1.0",
+    "@nestjs/platform-express": "^11.1.0",
+    "@prisma/adapter-pg": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "concurrently": "^9.2.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.0.0",
+    "express": "5.2.0",
+    "helmet": "^8.1.0",
+    "multer": "^2.0.2",
+    "pg": "8.16.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "sharp": "0.35.5",
+    "tsx": "^4.20.0",
+    "yazl": "3.3.1"
+  },
+  "devDependencies": {
+    "@types/cookie-parser": "^1.4.9",
+    "@types/express": "^5.0.0",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^24.0.0",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/yazl": "3.3.0",
+    "prisma": "7.10.1",
+    "typescript": "~5.9.3",
+    "vite": "^8.3.8"
+  }
+}

@@ -1,0 +1,86 @@
+generator client {
+  provider = "prisma-client"
+  output = "../src/generated/prisma"
+}
+datasource db {
+  provider = "postgresql"
+}
+model Participation {
+  id String @id @default(uuid())
+  browserId String
+  requestKey String
+  fullName String?
+  department String?
+  municipality String?
+  turnId String?
+  notes String?
+  phrase String?
+  projectionHidden Boolean @default(false)
+  photoApproved Boolean @default(false) @ignore
+  phraseApproved Boolean @default(false)
+  parish String?
+  imageKey String?
+  thumbKey String?
+  receivedAt DateTime @default(now())
+  acceptedAt DateTime?
+  privacyVersion String?
+  deletedAt DateTime?
+  @@unique([browserId, requestKey])
+  @@index([deletedAt, receivedAt, id])
+  @@index([department, receivedAt])
+  @@index([parish, receivedAt])
+  @@index([turnId, receivedAt])
+}
+model EventSettings {
+  id Int @id @default(1)
+  photoLimit Int @default(1)
+  generalUploads Boolean @default(true)
+}
+model TurnSettings {
+  id String @id
+  paused Boolean @default(false)
+  endsAt DateTime
+  startsAt DateTime?
+  title String?
+  photoLimit Int @default(10)
+}
+model Organizer {
+  id String @id @default(uuid())
+  username String @unique
+  passwordHash String
+  sessions Session[]
+  jobs Job[]
+}
+model Session {
+  tokenHash String @id
+  organizerId String
+  organizer Organizer @relation(fields: [organizerId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  @@index([expiresAt])
+}
+model Job {
+  id String @id @default(uuid())
+  organizerId String
+  organizer Organizer @relation(fields: [organizerId], references: [id], onDelete: Cascade)
+  kind String
+  filters Json
+  status String @default("queued")
+  attempts Int @default(0)
+  leaseUntil DateTime?
+  objectKey String?
+  createdAt DateTime @default(now())
+  expiresAt DateTime?
+  @@index([status, createdAt])
+  @@index([organizerId, createdAt])
+  @@index([expiresAt])
+}
+model Garbage {
+  key String @id
+  createdAt DateTime @default(now())
+}
+model RateLimit {
+  key String @id
+  count Int
+  expiresAt DateTime
+  @@index([expiresAt])
+}

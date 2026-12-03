@@ -1,0 +1,115 @@
+<div id="jnj-designs">
+  <div class="viz-carousel" aria-label="Propuestas de diseño para JnJ" data-previous-label="Diseño anterior" data-next-label="Diseño siguiente">
+    <section data-variant="Jornada" aria-label="Jornada">
+      <div class="design jornada">
+        <article class="screen" aria-label="Formulario de participantes">
+          <header class="brand">JnJ <small>Xela Toto 2026</small></header>
+          <div class="hero"><h2>¡Comparte tu alegría!</h2><p>Envía tu foto de la Jornada.</p></div>
+          <div class="content">
+            <div class="fields"><span>Nombre completo</span><span>Departamento</span><span>Municipio</span><span>Parroquia</span></div>
+            <div class="camera"><i data-lucide="camera" aria-hidden="true"></i> Tomar o elegir foto</div>
+            <div class="action">Enviar fotografía</div>
+          </div>
+        </article>
+        <article class="screen" aria-label="Panel de organizadores">
+          <header class="brand">JnJ <small>Organizadores</small></header>
+          <div class="content">
+            <div class="heading"><h2>Galería</h2><span class="action">Abrir proyección</span></div>
+            <div class="toolbar"><span>Turno 2</span><span>Departamento</span><span>Descargar ZIP</span></div>
+            <div class="gallery"><div><div class="sample one"></div>Ana López</div><div><div class="sample two"></div>Luis Pérez</div><div><div class="sample three"></div>María García</div><div><div class="sample four"></div>José Ruiz</div></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section data-variant="Por pasos" aria-label="Por pasos" hidden>
+      <div class="design steps">
+        <article class="screen" aria-label="Formulario por pasos">
+          <header class="brand">JnJ <small>Xela Toto 2026</small></header>
+          <div class="content">
+            <ol class="stepper"><li>Datos</li><li class="current">Foto</li><li>Revisar</li></ol>
+            <h2>Toma tu foto</h2>
+            <div class="camera preview"><i data-lucide="camera" aria-hidden="true"></i> Vista de cámara</div>
+            <div class="toolbar"><span>Frontal</span><span>Trasera</span><span>Elegir archivo</span></div>
+            <div class="action">Continuar</div>
+          </div>
+        </article>
+        <article class="screen" aria-label="Panel con menú lateral">
+          <header class="brand">JnJ <small>Organizadores</small></header>
+          <div class="dashboard">
+            <aside aria-label="Menú del panel"><strong>Turnos y QR</strong><span>Galería</span><span>Proyección</span></aside>
+            <div class="content"><div class="heading"><h2>Turnos y QR</h2><span class="action">Crear QR</span></div>
+              <div class="rows"><div><strong>Turno 1</strong><span>Cerrado</span></div><div><strong>Turno 2</strong><span>Abierto</span></div><div><strong>Turno 3</strong><span>Programado</span></div></div>
+              <div class="toolbar"><span>Editar horario y cupo</span><span>Descargar QR</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section data-variant="Esencial" aria-label="Esencial" hidden>
+      <div class="design essential">
+        <article class="screen" aria-label="Formulario de una sola pantalla">
+          <header class="brand">JnJ <small>Xela Toto 2026</small></header>
+          <div class="content">
+            <div class="heading"><h2>Envía tu foto</h2><span>Turno 2</span></div>
+            <div class="fields"><span>Nombre completo</span><span>Departamento</span><span>Municipio</span><span>Parroquia</span></div>
+            <div class="toolbar"><span>Tomar foto</span><span>Elegir archivo</span></div>
+            <div class="action">Enviar fotografía</div>
+          </div>
+        </article>
+        <article class="screen" aria-label="Panel con lista de envíos">
+          <header class="brand">JnJ <small>Organizadores</small></header>
+          <div class="content"><div class="heading"><h2>Fotos recibidas</h2><span class="action">Descargar ZIP</span></div>
+            <div class="toolbar"><span>Turno 2</span><span>Buscar participante</span><span>Abrir proyección</span></div>
+            <div class="rows"><div><span class="sample one"></span><strong>Ana López</strong><span>Mixco</span></div><div><span class="sample two"></span><strong>Luis Pérez</strong><span>Cobán</span></div><div><span class="sample three"></span><strong>María García</strong><span>Quetzaltenango</span></div></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </div>
+</div>
+<style>
+#jnj-designs{color-scheme:light;font:14px system-ui,sans-serif}
+#jnj-designs .design{--base:#fff;--text:#01384d;--soft:#e9f6fd;--line:#c4dce9;--brand:#006a92;--sky:#009fda;--yellow:#ffcb05;--red:#c4161c;--deep:#074272;--on-brand:#fff;--radius:15px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr);gap:14px;min-height:365px;align-items:stretch;color:var(--text)}
+#jnj-designs .screen{min-width:0;background:var(--base);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+#jnj-designs .screen::before{content:"";display:block;height:4px;background:linear-gradient(90deg,var(--brand) 0 42%,var(--sky) 42% 70%,var(--yellow) 70% 89%,var(--red) 89%)}
+#jnj-designs .brand{padding:12px 16px;display:flex;align-items:center;gap:9px;border-bottom:1px solid var(--line);color:var(--brand);font-size:19px;font-weight:800}
+#jnj-designs .brand small{font-size:12px;color:var(--text);font-weight:600}
+#jnj-designs .content{padding:15px;display:grid;align-content:start;gap:11px;min-width:0}
+#jnj-designs h2{margin:0;font:750 clamp(17px,2.4vw,25px)/1.1 system-ui,sans-serif}
+#jnj-designs p{margin:.5rem 0 0}
+#jnj-designs .hero{background:var(--brand);color:var(--on-brand);padding:20px 15px;border-bottom:4px solid var(--yellow)}
+#jnj-designs .fields{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#jnj-designs .fields span,#jnj-designs .toolbar span{border:1px solid var(--line);border-radius:7px;padding:7px;overflow-wrap:anywhere}
+#jnj-designs .camera{display:flex;align-items:center;justify-content:center;gap:7px;background:var(--soft);border-radius:8px;padding:12px;text-align:center}
+#jnj-designs .action{display:inline-block;background:var(--brand);color:var(--on-brand);border-radius:7px;padding:8px 11px;font-weight:650;text-align:center}
+#jnj-designs .heading,#jnj-designs .toolbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#jnj-designs .heading{justify-content:space-between}
+#jnj-designs .gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:12px}
+#jnj-designs .sample{height:65px;border-radius:6px;background:radial-gradient(circle at 50% 38%,var(--shape) 0 12%,transparent 13%),radial-gradient(ellipse at 50% 100%,var(--shape) 0 34%,transparent 35%),var(--wash);margin-bottom:4px}
+#jnj-designs .one{--shape:var(--brand);--wash:var(--soft)}#jnj-designs .two{--shape:var(--yellow);--wash:var(--soft)}#jnj-designs .three{--shape:var(--red);--wash:var(--soft)}#jnj-designs .four{--shape:var(--sky);--wash:var(--soft)}
+#jnj-designs .steps{--radius:12px}
+#jnj-designs .stepper{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+#jnj-designs .stepper li{border-bottom:2px solid var(--line);padding:0 3px 4px}#jnj-designs .stepper .current{border-color:var(--brand);font-weight:750}
+#jnj-designs .preview{min-height:98px}
+#jnj-designs .dashboard{display:grid;grid-template-columns:minmax(84px,1fr) minmax(0,3fr);min-height:300px}
+#jnj-designs aside{padding:12px 8px;background:var(--soft);display:flex;flex-direction:column;gap:12px;overflow-wrap:anywhere;font-size:12px}
+#jnj-designs .rows{display:grid}
+#jnj-designs .rows>div{display:flex;align-items:center;gap:8px;justify-content:space-between;border-bottom:1px solid var(--line);padding:10px 0;overflow-wrap:anywhere}
+#jnj-designs .rows .sample{width:32px;height:32px;flex:none;margin:0}
+#jnj-designs .rows strong{margin-right:auto}
+#jnj-designs .essential{--radius:5px}
+#jnj-designs .essential .fields{grid-template-columns:1fr}
+@media(max-width:630px){#jnj-designs .design{grid-template-columns:1fr;min-height:665px}}
+@media(max-width:350px){#jnj-designs .dashboard{grid-template-columns:1fr}#jnj-designs aside{flex-direction:row;flex-wrap:wrap}}
+</style>
+<script>
+if (globalThis.Tweak) {
+  document.getElementById('jnj-designs').querySelectorAll('.design').forEach(design => {
+    design.querySelectorAll('.screen').forEach(screen => {
+      const state = { radius: Number.parseInt(getComputedStyle(design).getPropertyValue('--radius'), 10) };
+      const tweak = new Tweak({ container: screen, onChange: () => screen.style.setProperty('--radius', state.radius + 'px') });
+      tweak.addSlider(state, 'radius', { label: 'Redondeo de bordes', min: 0, max: 28, unit: 'px' });
+    });
+  });
+}
+</script>
